@@ -1,0 +1,208 @@
+Race Number,Season,Grand Prix,Circuit,Country,Team,Car,Grid Position,Finishing Position,Race Winner,Winner Team,Fastest Lap,Pole Position Driver
+1,2007,Australia,Melbourne,Australia,McLaren,McLaren MP4-22 (Mercedes),4,3,Kimi Räikkönen,Ferrari,No,Kimi Raikkonen
+2,2007,Malaysia,Sepang (Kuala Lumpur),Malaysia,McLaren,McLaren MP4-22 (Mercedes),4,2,Fernando Alonso,McLaren,Yes,Felipe Massa
+3,2007,Bahrain,Sakhir,Bahrain,McLaren,McLaren MP4-22 (Mercedes),2,2,Felipe Massa,Ferrari,No,Felipe Massa
+4,2007,Spain,Barcelona,Spain,McLaren,McLaren MP4-22 (Mercedes),4,2,Felipe Massa,Ferrari,No,Felipe Massa
+5,2007,Monaco,Monaco,Monaco,McLaren,McLaren MP4-22 (Mercedes),2,2,Fernando Alonso,McLaren,No,Fernando Alonso
+6,2007,Canada,Montreal,Canada,McLaren,McLaren MP4-22 (Mercedes),1,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+7,2007,USA,Indianapolis,United States,McLaren,McLaren MP4-22 (Mercedes),1,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+8,2007,France,Magny-Cours,France,McLaren,McLaren MP4-22 (Mercedes),2,3,Kimi Räikkönen,Ferrari,No,Felipe Massa
+9,2007,Britain,Silverstone,United Kingdom,McLaren,McLaren MP4-22 (Mercedes),1,3,Kimi Räikkönen,Ferrari,No,Lewis Hamilton
+10,2007,Hungary,Hungaroring,Hungary,McLaren,McLaren MP4-22 (Mercedes),2,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+11,2007,Italy,Monza,Italy,McLaren,McLaren MP4-22 (Mercedes),2,2,Fernando Alonso,McLaren,No,Fernando Alonso
+12,2007,Japan,Fuji,Japan,McLaren,McLaren MP4-22 (Mercedes),1,1,Lewis Hamilton,McLaren,Yes,Lewis Hamilton
+13,2008,Australia,Melbourne,Australia,McLaren,McLaren MP4-23 (Mercedes),1,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+14,2008,Spain,Barcelona,Spain,McLaren,McLaren MP4-23 (Mercedes),5,3,Kimi Raikkonen,Ferrari,No,Kimi Raikkonen
+15,2008,Turkey,Istanbul,Turkey,McLaren,McLaren MP4-23 (Mercedes),3,2,Felipe Massa,Ferrari,No,Felipe Massa
+16,2008,Monaco,Monaco,Monaco,McLaren,McLaren MP4-23 (Mercedes),3,1,Lewis Hamilton,McLaren,No,Felipe Massa
+17,2008,Britain,Silverstone,United Kingdom,McLaren,McLaren MP4-23 (Mercedes),4,1,Lewis Hamilton,McLaren,No,Kimi Raikkonen
+18,2008,Germany,Hockenheim,Germany,McLaren,McLaren MP4-23 (Mercedes),1,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+19,2008,Europe,Valencia,Spain/Multi,McLaren,McLaren MP4-23 (Mercedes),2,2,Felipe Massa,Ferrari,No,Felipe Massa
+20,2008,Belgium,Spa-Francorchamps,Belgium,McLaren,McLaren MP4-23 (Mercedes),1,3,Felipe Massa,Ferrari,No,Lewis Hamilton
+21,2008,Singapore,Singapore,Singapore,McLaren,McLaren MP4-23 (Mercedes),2,3,Fernando Alonso,Renault,No,Felipe Massa
+22,2008,China,Shanghai,China,McLaren,McLaren MP4-23 (Mercedes),1,1,Lewis Hamilton,McLaren,Yes,Lewis Hamilton
+23,2009,Hungary,Hungaroring,Hungary,McLaren,McLaren MP4-24 (Mercedes),4,1,Lewis Hamilton,McLaren,No,Fernando Alonso
+24,2009,Europe,Valencia,Spain/Multi,McLaren,McLaren MP4-24 (Mercedes),1,2,Rubens Barrichello,Mercedes,No,Lewis Hamilton
+25,2009,Singapore,Singapore,Singapore,McLaren,McLaren MP4-24 (Mercedes),1,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+26,2009,Japan,Suzuka,Japan,McLaren,McLaren MP4-24 (Mercedes),3,3,Sebastian vettel,Red Bull,No,Sebastian vettel
+27,2009,Brazil,Interlagos,Brazil,McLaren,McLaren MP4-24 (Mercedes),17,3,Mark Webber,Red Bull Racing Team,No,Rubens Barrichello
+28,2010,Bahrain,Sakhir,Bahrain,McLaren,McLaren MP4-25 (Mercedes),4,3,Jenson Button,Mercedes,No,Jarno Trulli
+29,2010,China,Shanghai,China,McLaren,McLaren MP4-25 (Mercedes),6,2,Sebastian vettel,Red Bull,Yes,Sebastian vettel
+30,2010,Turkey,Istanbul,Turkey,McLaren,McLaren MP4-25 (Mercedes),2,1,Lewis Hamilton,McLaren,No,Mark Webber
+31,2010,Canada,Montreal,Canada,McLaren,McLaren MP4-25 (Mercedes),1,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+32,2010,Europe,Valencia,Spain/Multi,McLaren,McLaren MP4-25 (Mercedes),3,2,Sebastian vettel,Red Bull,No,Sebastian vettel
+33,2010,Britain,Silverstone,United Kingdom,McLaren,McLaren MP4-25 (Mercedes),4,2,Sebastian vettel,Red Bull,No,Mark Webber
+34,2010,Belgium,Spa-Francorchamps,Belgium,McLaren,McLaren MP4-25 (Mercedes),2,1,Lewis Hamilton,McLaren,Yes,Mark Webber
+35,2010,South Korea,Yeongam,South Korea,McLaren,McLaren MP4-25 (Mercedes),4,2,Fernando Alonso,Ferrari,No,Sebastian vettel
+36,2010,Abu Dhabi Yas,Marina,UAE,McLaren,McLaren MP4-25 (Mercedes),2,2,Sebastian vettel,Red Bull,No,Sebastian vettel
+37,2011,Australia,Melbourne,Australia,McLaren,McLaren MP4-26 (Mercedes),2,2,Sebastian vettel,Red Bull,No,Sebastian vettel
+38,2011,China,Shanghai,China,McLaren,McLaren MP4-26 (Mercedes),3,1,Lewis Hamilton,McLaren,No,Sebastian vettel
+39,2011,Spain,Barcelona,Spain,McLaren,McLaren MP4-26 (Mercedes),3,2,Sebastian vettel,Red Bull,Yes,Mark Webber
+40,2011,Germany,Nurburgring,Germany,McLaren,McLaren MP4-26 (Mercedes),2,1,Lewis Hamilton,McLaren,Yes,Mark Webber
+41,2011,South Korea,Yeongam,South Korea,McLaren,McLaren MP4-26 (Mercedes),1,2,Sebastian vettel,Red Bull,No,Lewis Hamilton
+42,2011,Abu Dhabi Yas,Marina,UAE,McLaren,McLaren MP4-26 (Mercedes),3,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+43,2012,Australia,Melbourne,Australia,McLaren,McLaren MP4-27 (Mercedes),1,3,Jenson Button,McLaren,No,Lewis Hamilton
+44,2012,Malaysia,Sepang (Kuala Lumpur),Malaysia,McLaren,McLaren MP4-27 (Mercedes),1,3,Fernando Alonso,Ferrari,No,Lewis Hamilton
+45,2012,China,Shanghai,China,McLaren,McLaren MP4-27 (Mercedes),7,3,Nico Rosberg,Mercedes,No,Nico Rosberg
+46,2012,Canada,Montreal,Canada,McLaren,McLaren MP4-27 (Mercedes),2,1,Lewis Hamilton,McLaren,No,Sebastian vettel
+47,2012,Hungary,Hungaroring,Hungary,McLaren,McLaren MP4-27 (Mercedes),1,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+48,2012,Italy,Monza,Italy,McLaren,McLaren MP4-27 (Mercedes),1,1,Lewis Hamilton,McLaren,No,Lewis Hamilton
+49,2012,USA,Austin,United States,McLaren,McLaren MP4-27 (Mercedes),2,1,Lewis Hamilton,McLaren,No,Sebastian vettel
+50,2013,Malaysia,Sepang (Kuala Lumpur),Malaysia,Mercedes,Mercedes F1-W04 (Mercedes),4,3,Sebastian vettel,Red Bull,No,Sebastian vettel
+51,2013,China,Shanghai,China,Mercedes,Mercedes F1-W04 (Mercedes),1,3,Fernando Alonso,Ferrari,No,Lewis Hamilton
+52,2013,Canada,Montreal,Canada,Mercedes,Mercedes F1-W04 (Mercedes),2,3,Sebastian vettel,Red Bull,No,Sebastian vettel
+53,2013,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W04 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+54,2013,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W04 (Mercedes),1,3,Sebastian vettel,Red Bull,No,Lewis Hamilton
+55,2014,Malaysia,Sepang (Kuala Lumpur),Malaysia,Mercedes,Mercedes F1-W05 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+56,2014,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W05 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Nico Rosberg
+57,2014,China,Shanghai,China,Mercedes,Mercedes F1-W05 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+58,2014,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W05 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+59,2014,Monaco,Monaco,Monaco,Mercedes,Mercedes F1-W05 (Mercedes),2,2,Nico Rosberg,Mercedes,No,Nico Rosberg
+60,2014,Austria,Spielberg,Austria,Mercedes,Mercedes F1-W05 (Mercedes),9,2,Nico Rosberg,Mercedes,No,Felipe Massa
+61,2014,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W05 (Mercedes),6,1,Lewis Hamilton,Mercedes,Yes,Nico Rosberg
+62,2014,Germany,Hockenheim,Germany,Mercedes,Mercedes F1-W05 (Mercedes),20,3,Nico Rosberg,Mercedes,Yes,Nico Rosberg
+63,2014,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W05 (Mercedes),22,3,Daniel Ricciardo,Red Bull,No,Nico Rosberg
+64,2014,Italy,Monza,Italy,Mercedes,Mercedes F1-W05 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+65,2014,Singapore,Singapore,Singapore,Mercedes,Mercedes F1-W05 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+66,2014,Japan,Suzuka,Japan,Mercedes,Mercedes F1-W05 (Mercedes),2,1,Lewis Hamilton,Mercedes,Yes,Nico Rosberg
+67,2014,Russia,Sochi,Russia,Mercedes,Mercedes F1-W05 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+68,2014,USA,Austin,United States,Mercedes,Mercedes F1-W05 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Nico Rosberg
+69,2014,Brazil,Interlagos,Brazil,Mercedes,Mercedes F1-W05 (Mercedes),2,2,Nico Rosberg,Mercedes,Yes,Nico Rosberg
+70,2014,Abu Dhabi Yas,Marina,UAE,Mercedes,Mercedes F1-W05 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Nico Rosberg
+71,2015,Australia,Melbourne,Australia,Mercedes,Mercedes F1-W06 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+72,2015,Malaysia,Sepang (Kuala Lumpur),Malaysia,Mercedes,Mercedes F1-W06 (Mercedes),1,2,Sebastian vettel,Red Bull,No,Lewis Hamilton
+73,2015,China,Shanghai,China,Mercedes,Mercedes F1-W06 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+74,2015,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W06 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+75,2015,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W06 (Mercedes),2,2,Nico Rosberg,Mercedes,Yes,Nico Rosberg
+76,2015,Monaco,Monaco,Monaco,Mercedes,Mercedes F1-W06 (Mercedes),1,3,Nico Rosberg,Mercedes,No,Lewis Hamilton
+77,2015,Canada,Montreal,Canada,Mercedes,Mercedes F1-W06 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+78,2015,Austria,Spielberg,Austria,Mercedes,Mercedes F1-W06 (Mercedes),1,2,Nico Rosberg,Mercedes,No,Lewis Hamilton
+79,2015,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W06 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+80,2015,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W06 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+81,2015,Italy,Monza,Italy,Mercedes,Mercedes F1-W06 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+82,2015,Japan,Suzuka,Japan,Mercedes,Mercedes F1-W06 (Mercedes),2,1,Lewis Hamilton,Mercedes,Yes,Nico Rosberg
+83,2015,Russia,Sochi,Russia,Mercedes,Mercedes F1-W06 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Nico Rosberg
+84,2015,USA,Austin,United States,Mercedes,Mercedes F1-W06 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Nico Rosberg
+85,2015,Mexico Mexico,City,Mexico,Mercedes,Mercedes F1-W06 (Mercedes),2,2,Nico Rosberg,Mercedes,No,Nico Rosberg
+86,2015,Brazil,Interlagos,Brazil,Mercedes,Mercedes F1-W06 (Mercedes),2,2,Nico Rosberg,Mercedes,Yes,Nico Rosberg
+87,2015,Abu Dhabi Yas,Marina,UAE,Mercedes,Mercedes F1-W06 (Mercedes),2,2,Nico Rosberg,Mercedes,No,Nico Rosberg
+88,2016,Australia,Melbourne,Australia,Mercedes,Mercedes F1-W07 (Mercedes),1,2,Nico Rosberg,Mercedes,No,Lewis Hamilton
+89,2016,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W07 (Mercedes),1,3,Nico Rosberg,Mercedes,No,Lewis Hamilton
+90,2016,Russia,Sochi,Russia,Mercedes,Mercedes F1-W07 (Mercedes),10,2,Nico Rosberg,Mercedes,No,Nico Rosberg
+91,2016,Monaco,Monaco,Monaco,Mercedes,Mercedes F1-W07 (Mercedes),3,1,Lewis Hamilton,Mercedes,Yes,Daniel Ricciardo
+92,2016,Canada,Montreal,Canada,Mercedes,Mercedes F1-W07 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+93,2016,Austria,Spielberg,Austria,Mercedes,Mercedes F1-W07 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+94,2016,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W07 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+95,2016,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W07 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Nico Rosberg
+96,2016,Germany,Hockenheim,Germany,Mercedes,Mercedes F1-W07 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Nico Rosberg
+97,2016,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W07 (Mercedes),21,3,Nico Rosberg,Mercedes,Yes,Nico Rosberg
+98,2016,Italy,Monza,Italy,Mercedes,Mercedes F1-W07 (Mercedes),1,2,Nico Rosberg,Mercedes,No,Lewis Hamilton
+99,2016,Singapore,Singapore,Singapore,Mercedes,Mercedes F1-W07 (Mercedes),3,3,Nico Rosberg,Mercedes,No,Nico Rosberg
+100,2016,Japan,Suzuka,Japan,Mercedes,Mercedes F1-W07 (Mercedes),2,3,Nico Rosberg,Mercedes,No,Nico Rosberg
+101,2016,USA,Austin,United States,Mercedes,Mercedes F1-W07 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+102,2016,Mexico Mexico,City,Mexico,Mercedes,Mercedes F1-W07 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+103,2016,Brazil,Interlagos,Brazil,Mercedes,Mercedes F1-W07 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+104,2016,Abu Dhabi Yas,Marina,UAE,Mercedes,Mercedes F1-W07 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+105,2017,Australia,Melbourne,Australia,Mercedes,Mercedes F1-W08 (Mercedes),1,2,Sebastian vettel,Red Bull,No,Lewis Hamilton
+106,2017,China,Shanghai,China,Mercedes,Mercedes F1-W08 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+107,2017,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W08 (Mercedes),2,2,Sebastian vettel,Red Bull,Yes,Valtteri Bottas
+108,2017,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W08 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+109,2017,Canada,Montreal,Canada,Mercedes,Mercedes F1-W08 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+110,2017,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W08 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+111,2017,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W08 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+112,2017,Italy,Monza,Italy,Mercedes,Mercedes F1-W08 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+113,2017,Singapore,Singapore,Singapore,Mercedes,Mercedes F1-W08 (Mercedes),5,1,Lewis Hamilton,Mercedes,Yes,Sebastian vettel
+114,2017,Malaysia,Sepang (Kuala Lumpur),Malaysia,Mercedes,Mercedes F1-W08 (Mercedes),1,2,Max Verstappen,Red Bull,No,Lewis Hamilton
+115,2017,Japan,Suzuka,Japan,Mercedes,Mercedes F1-W08 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+116,2017,USA,Austin,United States,Mercedes,Mercedes F1-W08 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+117,2017,Abu Dhabi Yas,Marina,UAE,Mercedes,Mercedes F1-W08 (Mercedes),2,2,Valtteri Bottas,Mercedes,No,Valtteri Bottas
+118,2018,Australia,Melbourne,Australia,Mercedes,Mercedes F1-W09 (Mercedes),1,2,Sebastian vettel,Ferrari,No,Lewis Hamilton
+119,2018,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W09 (Mercedes),9,3,Sebastian vettel,Ferrari,No,Sebastian vettel
+120,2018,Azerbaijan,Baku,Azerbaijan,Mercedes,Mercedes F1-W09 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Sebastian vettel
+121,2018,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W09 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+122,2018,Monaco,Monaco,Monaco,Mercedes,Mercedes F1-W09 (Mercedes),3,3,Daniel Ricciardo,Red Bull Racing Team,No,Daniel Ricciardo
+123,2018,France Le,Castellet,France,Mercedes,Mercedes F1-W09 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+124,2018,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W09 (Mercedes),1,2,Sebastian vettel,Ferrari,No,Lewis Hamilton
+125,2018,Germany,Hockenheim,Germany,Mercedes,Mercedes F1-W09 (Mercedes),14,1,Lewis Hamilton,Mercedes,Yes,Sebastian vettel
+126,2018,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W09 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+127,2018,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W09 (Mercedes),1,2,Sebastian vettel,Ferrari,No,Lewis Hamilton
+128,2018,Italy,Monza,Italy,Mercedes,Mercedes F1-W09 (Mercedes),3,1,Lewis Hamilton,Mercedes,Yes,Kimi Raikkonen
+129,2018,Singapore,Singapore,Singapore,Mercedes,Mercedes F1-W09 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+130,2018,Russia,Sochi,Russia,Mercedes,Mercedes F1-W09 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Valtteri Bottas
+131,2018,Japan,Suzuka,Japan,Mercedes,Mercedes F1-W09 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+132,2018,USA,Austin,United States,Mercedes,Mercedes F1-W09 (Mercedes),1,3,Kimi Raikkonen,Ferrari,Yes,Lewis Hamilton
+133,2018,Brazil,Interlagos,Brazil,Mercedes,Mercedes F1-W09 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+134,2018,Abu Dhabi Yas,Marina,UAE,Mercedes,Mercedes F1-W09 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+135,2019,Australia,Melbourne,Australia,Mercedes,Mercedes F1-W10 (Mercedes),1,2,Valtteri Bottas,Mercedes,No,Lewis Hamilton
+136,2019,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W10 (Mercedes),3,1,Lewis Hamilton,Mercedes,No,Charles Leclerc
+137,2019,China,Shanghai,China,Mercedes,Mercedes F1-W10 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Valtteri Bottas
+138,2019,Azerbaijan,Baku,Azerbaijan,Mercedes,Mercedes F1-W10 (Mercedes),2,2,Valtteri Bottas,Mercedes,No,Valtteri Bottas
+139,2019,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W10 (Mercedes),2,1,Lewis Hamilton,Mercedes,Yes,Valtteri Bottas
+140,2019,Monaco,Monaco,Monaco,Mercedes,Mercedes F1-W10 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+141,2019,Canada,Montreal,Canada,Mercedes,Mercedes F1-W10 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Sebastian vettel
+142,2019,France Le,Castellet,France,Mercedes,Mercedes F1-W10 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+143,2019,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W10 (Mercedes),2,1,Lewis Hamilton,Mercedes,Yes,Valtteri Bottas
+144,2019,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W10 (Mercedes),3,1,Lewis Hamilton,Mercedes,No,Max Verstappen
+145,2019,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W10 (Mercedes),3,2,Charles Leclerc,Ferrari,No,Charles Leclerc
+146,2019,Italy,Monza,Italy,Mercedes,Mercedes F1-W10 (Mercedes),2,3,Charles Leclerc,Ferrari,Yes,Charles Leclerc
+147,2019,Russia,Sochi,Russia,Mercedes,Mercedes F1-W10 (Mercedes),2,1,Lewis Hamilton,Mercedes,Yes,Charles Leclerc
+148,2019,Japan,Suzuka,Japan,Mercedes,Mercedes F1-W10 (Mercedes),4,3,Valtteri Bottas,Mercedes,Yes,Sebastian vettel
+149,2019,Mexico Mexico,City,Mexico,Mercedes,Mercedes F1-W10 (Mercedes),3,1,Lewis Hamilton,Mercedes,No,Charles Leclerc
+150,2019,USA,Austin,United States,Mercedes,Mercedes F1-W10 (Mercedes),5,2,Valtteri Bottas,Mercedes,No,Valtteri Bottas
+151,2019,Abu Dhabi Yas,Marina,UAE,Mercedes,Mercedes F1-W10 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+152,2020,Styria,Spielberg,Austria,Mercedes,Mercedes F1-W11 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+153,2020,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W11 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+154,2020,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W11 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+155,2020,70th Anniversary,Silverstone,United Kingdom,Mercedes,Mercedes F1-W11 (Mercedes),2,2,Max Verstappen,Red Bull,Yes,Max Verstappen
+156,2020,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W11 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+157,2020,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W11 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+158,2020,Tuscany,Mugello,Italy,Mercedes,Mercedes F1-W11 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+159,2020,Russia,Sochi,Russia,Mercedes,Mercedes F1-W11 (Mercedes),1,3,Valtteri Bottas,Mercedes,No,Lewis Hamilton
+160,2020,Eifel,Nurburgring,Germany,Mercedes,Mercedes F1-W11 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Valtteri Bottas
+161,2020,Portugal,Portimao,Portugal,Mercedes,Mercedes F1-W11 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+162,2020,Emilia-Romagna,Imola,Italy,Mercedes,Mercedes F1-W11 (Mercedes),2,1,Lewis Hamilton,Mercedes,Yes,Valtteri Bottas
+163,2020,Turkey,Istanbul,Turkey,Mercedes,Mercedes F1-W11 (Mercedes),6,1,Lewis Hamilton,Mercedes,No,Lance Stroll
+164,2020,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W11 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+165,2020,Abu Dhabi Yas,Marina,UAE,Mercedes,Mercedes F1-W11 (Mercedes),3,3,Max Verstappen,Red Bull,No,Max Verstappen
+166,2021,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W12 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Max Verstappen
+167,2021,Emilia-Romagna,Imola,Italy,Mercedes,Mercedes F1-W12 (Mercedes),1,2,Max Verstappen,Red Bull,Yes,Lewis Hamilton
+168,2021,Portugal,Portimao,Portugal,Mercedes,Mercedes F1-W12 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Valtteri Bottas
+169,2021,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W12 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+170,2021,France Le,Castellet,France,Mercedes,Mercedes F1-W12 (Mercedes),2,2,Max Verstappen,Red Bull,No,Max Verstappen
+171,2021,Styria,Spielberg,Austria,Mercedes,Mercedes F1-W12 (Mercedes),2,2,Max Verstappen,Red Bull,Yes,Max Verstappen
+172,2021,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W12 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Max Verstappen
+173,2021,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W12 (Mercedes),1,2,Esteben Ocon,Alpine,No,Lewis Hamilton
+174,2021,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W12 (Mercedes),3,3,Max Verstappen,Red Bull,No,Max Verstappen
+175,2021,Netherlands,Zandvoort,Netherlands,Mercedes,Mercedes F1-W12 (Mercedes),2,2,Max Verstappen,Red Bull,Yes,Max Verstappen
+176,2021,Russia,Sochi,Russia,Mercedes,Mercedes F1-W12 (Mercedes),4,1,Lewis Hamilton,Mercedes,No,Max Verstappen
+177,2021,USA,Austin,United States,Mercedes,Mercedes F1-W12 (Mercedes),2,2,Max Verstappen,Red Bull,Yes,Max Verstappen
+178,2021,Mexico City Mexico,City,Mexico,Mercedes,Mercedes F1-W12 (Mercedes),2,2,Max Verstappen,Red Bull,No,Valtteri Bottas
+179,2021,São Paulo,Interlagos,Brazil,Mercedes,Mercedes F1-W12 (Mercedes),10,1,Lewis Hamilton,Mercedes,No,Valtteri Bottas
+180,2021,Qatar,Lusail,Qatar,Mercedes,Mercedes F1-W12 (Mercedes),1,1,Lewis Hamilton,Mercedes,No,Lewis Hamilton
+181,2021,Saudi Arabia,Jeddah,Saudi Arabia,Mercedes,Mercedes F1-W12 (Mercedes),1,1,Lewis Hamilton,Mercedes,Yes,Lewis Hamilton
+182,2021,Abu Dhabi Yas,Marina,UAE,Mercedes,Mercedes F1-W12 (Mercedes),2,2,Max Verstappen,Red bull,No,Max Verstappen
+183,2022,Bahrain,Sakhir,Bahrain,Mercedes,Mercedes F1-W13 (Mercedes),5,3,Charles Leclerc,Ferrari,No,Charles Leclerc
+184,2022,Canada,Montreal,Canada,Mercedes,Mercedes F1-W13 (Mercedes),4,3,Max Verstappen,Red Bull,No,Max Verstappen
+185,2022,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W13 (Mercedes),5,3,Carlos Sainz,Ferrari,Yes,Carlos Sainz
+186,2022,Austria,Spielberg,Austria,Mercedes,Mercedes F1-W13 (Mercedes),8,3,Charles Leclerc,Ferrari,No,Max Verstappen
+187,2022,France Le,Castellet,France,Mercedes,Mercedes F1-W13 (Mercedes),4,2,Max Verstappen,Red Bull,No,Charles Leclerc
+188,2022,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W13 (Mercedes),7,2,Max Verstappen,Red Bull,Yes,George Russell
+189,2022,USA,Austin,United States,Mercedes,Mercedes F1-W13 (Mercedes),3,2,Max Verstappen,Red Bull,No,Carlos Sainz
+190,2022,Mexico City Mexico,City,Mexico,Mercedes,Mercedes F1-W13 (Mercedes),3,2,Max Verstappen,Red Bull,No,Max Verstappen
+191,2022,São Paulo,Interlagos,Brazil,Mercedes,Mercedes F1-W13 (Mercedes),2,2,George Russell,Mercedes,No,Kevin magnussen
+192,2023,Australia,Melbourne,Australia,Mercedes,Mercedes F1-W14 (Mercedes),3,2,Max Verstappen,Red Bull,No,Max Verstappen
+193,2023,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W14 (Mercedes),4,2,Max Verstappen,Red Bull,No,Max Verstappen
+194,2023,Canada,Montreal,Canada,Mercedes,Mercedes F1-W14 (Mercedes),3,3,Max Verstappen,Red Bull,No,Max Verstappen
+195,2023,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W14 (Mercedes),7,3,Max Verstappen,Red Bull,No,Max Verstappen
+196,2023,Singapore,Singapore,Singapore,Mercedes,Mercedes F1-W14 (Mercedes),5,3,Charles Leclerc,Ferrari,Yes,Charles Leclerc
+197,2023,Mexico City Mexico,City,USA,Mercedes,Mercedes F1-W14 (Mercedes),6,2,Max Verstappen,Red Bull,No,Charles Leclerc
+198,2024,Spain,Barcelona,Spain,Mercedes,Mercedes F1-W15 (Mercedes),3,3,Max Verstappen,Red Bull,No,Lando Norris
+199,2024,Britain,Silverstone,United Kingdom,Mercedes,Mercedes F1-W15 (Mercedes),2,1,Lewis Hamilton,Mercedes,No,Max Verstappen
+200,2024,Hungary,Hungaroring,Hungary,Mercedes,Mercedes F1-W15 (Mercedes),5,3,Oscar Piastri,McLaren,No,Lando Norris
+201,2024,Belgium,Spa-Francorchamps,Belgium,Mercedes,Mercedes F1-W15 (Mercedes),3,1,Lewis Hamilton,Mercedes,No,Charles Leclerc
+202,2024,Las Vegas Las,Vegas,United States,Mercedes,Mercedes F1-W15 (Mercedes),10,2,George Russell,Mercedes,No,George Russell
+203,2026,China,Shanghai,China,Ferrari,Ferrari SF-26 (Ferrari),3,3,Kimi Antonelli,Mercedes,No,Kimi Antonelli
+204,2026,Canada,Montreal,Canada,Ferrari,Ferrari SF-26 (Ferrari),5,2,Kimi Antonelli,Mercedes,No,George Russell
+205,2026,Monaco,Monaco,Monaco,Ferrari,Ferrari SF-26 (Ferrari),3,2,Kimi Antonelli,Mercedes,No,Kimi Antonelli
+206,2026,Barcelona-Catalunya,Barcelona,Spain,Ferrari,Ferrari SF-26 (Ferrari),2,1,Lewis Hamilton,Ferrari,Yes,George Russell
+207,2026,Britain,Silverstone,United Kingdom,Ferrari,Ferrari SF-26 (Ferrari),3,3,Charles Leclerc,Ferrari,No,Kimi Antonelli
